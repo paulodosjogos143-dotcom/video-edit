@@ -1,6 +1,6 @@
 package com.cutly.editor.editor
 
-import android.annotation.SuppressLint
+import androidx.annotation.SuppressLint
 import android.content.Context
 import android.util.AttributeSet
 import android.view.GestureDetector
