@@ -23,6 +23,12 @@ val coreCheck by tasks.registering(JavaExec::class) {
     mainClass.set("com.cutly.core.CoreTestKt")
 }
 
+// The suite is a plain main() harness (coreCheck), not JUnit — the built-in
+// test task finds sources but no tests, which Gradle 9 fails on by default.
+tasks.withType<Test>().configureEach {
+    failOnNoDiscoveredTests = false
+}
+
 tasks.named("check") {
     dependsOn(coreCheck)
 }
