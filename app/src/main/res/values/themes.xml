@@ -60,7 +60,7 @@
         <item name="android:textColor">@color/cutly_primary</item>
     </style>
 
-    <style name="Widget.Cutly.IconButton" parent="Widget.Material3.IconButton.Filled.Tonal">
+    <style name="Widget.Cutly.IconButton" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
         <item name="iconTint">@color/cutly_text_primary</item>
         <item name="backgroundTint">@color/cutly_surface_high</item>
     </style>
