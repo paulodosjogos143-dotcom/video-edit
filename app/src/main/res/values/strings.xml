@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUTLY</string>
+    <string name="tagline">Editor de vídeo profissional</string>
+
+    <!-- Home -->
+    <string name="home_new_project">Novo projeto</string>
+    <string name="home_recent">Projetos recentes</string>
+    <string name="home_empty">Nenhum projeto ainda.\nToque em “Novo projeto” para começar.</string>
+    <string name="home_settings">Configurações</string>
+    <string name="home_tools">Ferramentas rápidas</string>
+    <string name="tool_beats">Batidas</string>
+    <string name="tool_captions">Legendas</string>
+    <string name="tool_auto">Melhoria automática</string>
+    <string name="tool_split">Recorte inteligente</string>
+
+    <!-- New project dialog -->
+    <string name="new_project_title">Novo projeto</string>
+    <string name="new_project_name">Nome do projeto</string>
+    <string name="new_project_name_hint">Meu vídeo</string>
+    <string name="new_project_aspect">Proporção</string>
+    <string name="aspect_169">16:9 (paisagem)</string>
+    <string name="aspect_916">9:16 (vertical)</string>
+    <string name="aspect_11">1:1 (quadrado)</string>
+    <string name="aspect_43">4:3</string>
+    <string name="create">Criar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Excluir</string>
+    <string name="rename">Renomear</string>
+    <string name="duplicate">Duplicar</string>
+
+    <!-- Editor -->
+    <string name="editor_export">Exportar</string>
+    <string name="editor_undo">Desfazer</string>
+    <string name="editor_redo">Refazer</string>
+    <string name="editor_add">Adicionar</string>
+    <string name="editor_add_media">Adicionar mídia</string>
+    <string name="editor_no_clip">Selecione um clipe na linha do tempo</string>
+    <string name="editor_load_failed">Não foi possível carregar o projeto</string>
+    <string name="editor_missing_media">Mídia ausente</string>
+    <string name="editor_saved">Projeto salvo</string>
+    <string name="editor_preview_error">Erro na pré-visualização: %1$s</string>
+
+    <!-- Tools -->
+    <string name="tool_text">Texto</string>
+    <string name="tool_audio">Áudio</string>
+    <string name="tool_speed">Velocidade</string>
+    <string name="tool_filters">Filtros</string>
+    <string name="tool_adjust">Ajustes</string>
+    <string name="tool_transition">Transição</string>
+    <string name="tool_layers">Camadas</string>
+    <string name="tool_captions_panel">Legendas</string>
+    <string name="tool_zoom">Zoom</string>
+    <string name="tool_split_panel">Dividir</string>
+    <string name="tool_volume">Volume</string>
+
+    <!-- Text panel -->
+    <string name="text_add">Adicionar texto</string>
+    <string name="text_edit">Editar texto</string>
+    <string name="text_content">Conteúdo</string>
+    <string name="text_size">Tamanho</string>
+    <string name="text_color">Cor</string>
+    <string name="text_background">Fundo</string>
+    <string name="text_bold">Negrito</string>
+    <string name="text_italic">Itálico</string>
+    <string name="text_align">Alinhamento</string>
+    <string name="text_shadow">Sombra</string>
+    <string name="text_duration">Duração</string>
+
+    <!-- Audio panel -->
+    <string name="audio_pick_music">Escolher música</string>
+    <string name="audio_volume">Volume</string>
+    <string name="audio_fade_in">Fade de entrada</string>
+    <string name="audio_fade_out">Fade de saída</string>
+    <string name="audio_mute">Silenciar</string>
+    <string name="audio_detect_beats">Detectar batidas</string>
+    <string name="audio_split_beats">Dividir nas batidas</string>
+    <string name="audio_beats_found">%1$d batidas encontradas · %2$s BPM</string>
+    <string name="audio_detecting">Analisando áudio…</string>
+    <string name="audio_no_clip">Selecione um clipe de áudio ou vídeo</string>
+    <string name="audio_clear_beats">Limpar marcações</string>
+    <string name="audio_markers">Marcações</string>
+
+    <!-- Speed -->
+    <string name="speed_title">Velocidade do clipe</string>
+    <string name="speed_hint">A duração do clipe se adapta automaticamente</string>
+
+    <!-- Filters -->
+    <string name="filters_title">Filtros</string>
+
+    <!-- Adjust -->
+    <string name="adjust_brightness">Brilho</string>
+    <string name="adjust_contrast">Contraste</string>
+    <string name="adjust_saturation">Saturação</string>
+    <string name="adjust_warmth">Calor</string>
+    <string name="adjust_reset">Redefinir</string>
+    <string name="adjust_auto">Melhoria automática</string>
+    <string name="adjust_auto_done">Ajustes automáticos aplicados</string>
+
+    <!-- Transition -->
+    <string name="transition_title">Transição para o próximo clipe</string>
+    <string name="transition_none">Nenhuma</string>
+    <string name="transition_dissolve">Dissolver</string>
+    <string name="transition_fade_black">Fade (preto)</string>
+    <string name="transition_slide_left">Deslizar ←</string>
+    <string name="transition_slide_right">Deslizar →</string>
+    <string name="transition_duration">Duração</string>
+    <string name="transition_need_next">O último clipe não tem transição</string>
+
+    <!-- Layers -->
+    <string name="layers_title">Camadas</string>
+    <string name="layers_add_image">Adicionar imagem</string>
+    <string name="layers_add_video">Adicionar vídeo (PIP)</string>
+    <string name="layers_empty">Nenhuma camada. Adicione imagens ou vídeos sobrepostos.</string>
+    <string name="layers_size">Tamanho</string>
+    <string name="layers_limit">Perfil %1$s permite até %2$d camada(s) de vídeo</string>
+
+    <!-- Captions -->
+    <string name="captions_title">Legendas automáticas</string>
+    <string name="captions_offline">Gerar por vozes (offline)</string>
+    <string name="captions_online">Transcrever com IA online</string>
+    <string name="captions_need_config">Configure a transcrição online nas configurações</string>
+    <string name="captions_running">Gerando legendas…</string>
+    <string name="captions_done">%1$d legendas criadas</string>
+    <string name="captions_empty">Nenhuma fala detectada</string>
+    <string name="captions_clear">Remover legendas</string>
+    <string name="captions_edit">Editar legenda</string>
+    <string name="captions_style">Estilo</string>
+
+    <!-- Zoom -->
+    <string name="zoom_title">Zoom e enquadramento</string>
+    <string name="zoom_scale">Escala</string>
+    <string name="zoom_reset">Redefinir</string>
+    <string name="zoom_set_end">Definir fim como atual</string>
+    <string name="zoom_animate">Animar (Ken Burns)</string>
+    <string name="zoom_hint">Use dois dedos na pré-visualização para ajustar</string>
+
+    <!-- Split -->
+    <string name="split_at_playhead">Dividir no cursor</string>
+    <string name="split_body">Body Split (cenas e movimento)</string>
+    <string name="split_analysing">Analisando cenas…</string>
+    <string name="split_found">%1$d cortes detectados</string>
+    <string name="split_none_found">Nenhum corte detectado</string>
+    <string name="split_duplicate">Duplicar clipe</string>
+    <string name="split_delete">Excluir clipe</string>
+
+    <!-- Export -->
+    <string name="export_title">Exportar vídeo</string>
+    <string name="export_resolution">Resolução</string>
+    <string name="export_fps">Quadros por segundo</string>
+    <string name="export_quality">Qualidade</string>
+    <string name="export_quality_draft">Rascunho</string>
+    <string name="export_quality_standard">Padrão</string>
+    <string name="export_quality_high">Alta</string>
+    <string name="export_start">Exportar</string>
+    <string name="export_progress">Exportando… %1$d%%</string>
+    <string name="export_done">Vídeo salvo em Movies/Cutly</string>
+    <string name="export_failed">Falha na exportação: %1$s</string>
+    <string name="export_cancel">Cancelar</string>
+    <string name="export_unsupported_height">Este aparelho não suporta %1$s</string>
+    <string name="export_capped">Limitado a %1$s pelo perfil de desempenho</string>
+    <string name="export_empty_project">Adicione pelo menos um vídeo</string>
+    <string name="export_share">Compartilhar</string>
+    <string name="export_open">Abrir</string>
+    <string name="export_notification_channel">Exportação de vídeo</string>
+    <string name="export_notification_text">Renderizando seu vídeo…</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Configurações</string>
+    <string name="settings_performance">Desempenho</string>
+    <string name="settings_performance_hint">O perfil é escolhido automaticamente conforme o hardware. Mudar o perfil pode afetar a suavidade da pré-visualização e o tamanho do arquivo exportado.</string>
+    <string name="settings_profile_auto">Automático (recomendado)</string>
+    <string name="settings_device">Dispositivo</string>
+    <string name="settings_ai">Inteligência artificial</string>
+    <string name="settings_transcription">Transcrição online (IA)</string>
+    <string name="settings_transcription_hint">Compatível com OpenAI /whisper. Use um servidor local para funcionar offline.</string>
+    <string name="settings_api_url">URL base</string>
+    <string name="settings_api_key">Chave de API</string>
+    <string name="settings_api_model">Modelo</string>
+    <string name="settings_transcription_test">Testar conexão</string>
+    <string name="settings_transcription_ok">Conexão OK</string>
+    <string name="settings_transcription_fail">Falha: %1$s</string>
+    <string name="settings_storage">Armazenamento</string>
+    <string name="settings_clear_cache">Limpar cache de miniaturas (%1$s)</string>
+    <string name="settings_about">Sobre</string>
+    <string name="settings_about_body">CUTLY %1$s — editor de vídeo completo, leve e offline.\nNenhum dado sai do aparelho sem sua ação.</string>
+    <string name="settings_save">Salvar</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="close">Fechar</string>
+    <string name="loading">Carregando…</string>
+    <string name="seconds">%1$s s</string>
+    <string name="permission_needed">Permissão necessária para acessar seus arquivos</string>
+    <string name="error_generic">Algo deu errado. Tente novamente.</string>
+    <string name="ms_format">%1$d ms</string>
+    <string name="clip_duration">Duração: %1$s</string>
+</resources>

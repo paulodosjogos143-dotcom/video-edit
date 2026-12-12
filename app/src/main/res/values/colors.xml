@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base palette: graphite/black with purple & blue accents -->
+    <color name="cutly_background">#0B0B10</color>
+    <color name="cutly_surface">#14141C</color>
+    <color name="cutly_surface_high">#1D1D29</color>
+    <color name="cutly_card">#20202D</color>
+    <color name="cutly_stroke">#2C2C3C</color>
+
+    <color name="cutly_primary">#8B5CF6</color>
+    <color name="cutly_primary_pressed">#7C3AED</color>
+    <color name="cutly_primary_dim">#3B2A66</color>
+    <color name="cutly_accent">#3B82F6</color>
+    <color name="cutly_accent_dim">#1E3A6E</color>
+
+    <color name="cutly_text_primary">#F2F2F7</color>
+    <color name="cutly_text_secondary">#A0A0B8</color>
+    <color name="cutly_text_muted">#6C6C82</color>
+
+    <color name="cutly_success">#34D399</color>
+    <color name="cutly_warning">#FBBF24</color>
+    <color name="cutly_danger">#F87171</color>
+
+    <color name="cutly_playhead">#FF4D6D</color>
+    <color name="cutly_clip_video">#4C3F8F</color>
+    <color name="cutly_clip_video_border">#7C6BC4</color>
+    <color name="cutly_clip_audio">#1F6F5C</color>
+    <color name="cutly_clip_audio_border">#34D399</color>
+    <color name="cutly_clip_layer">#7C4DFF4D</color>
+    <color name="cutly_clip_text">#8B5CF6</color>
+    <color name="cutly_clip_selected">#FFFFFF</color>
+    <color name="cutly_ruler">#3A3A4C</color>
+    <color name="cutly_beat">#FBBF24</color>
+
+    <color name="cutly_scrim">#99000000</color>
+    <color name="cutly_black">#000000</color>
+    <color name="cutly_white">#FFFFFF</color>
+</resources>
