@@ -17,13 +17,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 17 (toolchains)
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Set up JDK 21 (Gradle/AGP)
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '21'
@@ -42,9 +42,24 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run core tests + assemble debug APK
-        run: ./gradlew :core:check :app:assembleDebug --stacktrace
+        run: |
+          set +e
+          ./gradlew :core:check :app:assembleDebug --stacktrace 2>&1 | tee /tmp/build.log
+          rc=${PIPESTATUS[0]}
+          echo "exit=$rc"
+          {
+            echo "### Gradle exit code: \`$rc\`"
+            echo '```'
+            tail -n 120 /tmp/build.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          grep -E "^e: |FAILURE:|What went wrong|Caused by:|error:" /tmp/build.log | head -50 | while IFS= read -r line; do
+            echo "::error::$line"
+          done
+          exit $rc
 
       - name: Upload APK artifact
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
@@ -52,6 +67,7 @@ jobs:
           if-no-files-found: error
 
       - name: Publish release asset (apk-debug tag)
+        if: success()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
