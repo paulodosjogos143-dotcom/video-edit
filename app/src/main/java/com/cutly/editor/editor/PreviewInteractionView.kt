@@ -1,6 +1,5 @@
 package com.cutly.editor.editor
 
-import androidx.annotation.SuppressLint
 import android.content.Context
 import android.util.AttributeSet
 import android.view.GestureDetector
@@ -67,7 +66,7 @@ class PreviewInteractionView @JvmOverloads constructor(
     private var lastTouchY = 0f
     private var panning = false
 
-    @SuppressLint("ClickableViewAccessibility")
+    @Suppress("ClickableViewAccessibility")
     override fun onTouchEvent(event: MotionEvent): Boolean {
         scaleDetector.onTouchEvent(event)
         tapDetector.onTouchEvent(event)

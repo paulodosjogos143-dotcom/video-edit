@@ -147,7 +147,7 @@
         android:layout_margin="20dp"
         android:src="@drawable/ic_plus"
         android:contentDescription="@string/home_new_project"
-        app:customSize="64dp"
+        app:fabCustomSize="64dp"
         app:maxImageSize="30dp"
         app:backgroundTint="@color/cutly_primary"
         app:tint="@color/cutly_white"

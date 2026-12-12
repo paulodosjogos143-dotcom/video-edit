@@ -19,7 +19,7 @@ val coreCheck by tasks.registering(JavaExec::class) {
     group = "verification"
     description = "Runs the CUTLY core logic test suite."
     dependsOn(tasks.named("testClasses"))
-    classpath = sourceSets["test"].output + configurations["runtimeClasspath"]
+    classpath = sourceSets["test"].runtimeClasspath
     mainClass.set("com.cutly.core.CoreTestKt")
 }
 
